@@ -1,0 +1,16 @@
+
+#wlc{
+    font-size: 80px;
+    color: rgb(54, 51, 51);
+    font-weight: 900;
+    text-align: center;
+    text-transform: capitalize;
+}
+button{
+    padding: 20px 15px;
+    border: 20px;
+    background: rgb(154, 218, 154);
+    color: aliceblue;
+    text-align: center;
+    font-size: 14px;
+}
